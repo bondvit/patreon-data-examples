@@ -1,0 +1,109 @@
+[
+  {
+    "record_type": "campaign",
+    "campaign_id": "102208",
+    "creator_name": "CGP Grey",
+    "vanity": "cgpgrey",
+    "url": "https://www.patreon.com/cgpgrey",
+    "creation_name": "Creating Youtube videos",
+    "summary": "CGP Grey makes video for The Internet to enjoy on topics that catch his attention.  Randomly uploaded, but obsessively created.",
+    "one_liner": "Complex things explained.",
+    "patron_count": null,
+    "paid_member_count": null,
+    "tier_count": 6,
+    "tiers": [
+      {
+        "id": "10252471",
+        "title": "Free",
+        "amount_cents": 0,
+        "amount_usd": 0,
+        "description": null,
+        "patron_count": null,
+        "image_url": null,
+        "requires_shipping": false
+      },
+      {
+        "id": "464992",
+        "title": "Bonnie Bee Brigade",
+        "amount_cents": 300,
+        "amount_usd": 3,
+        "description": "Here's what you get:\nApproved comments on YouTube\n\nWallpapers here: http://www.cgpgrey.com/supporter-wallpaper\n\nAccess to Discord",
+        "patron_count": null,
+        "image_url": "https://c10.patreonusercontent.com/4/patreon-media/p/reward/464992/0542b21bdb544a7daedbe27b29da8e34/eyJ3Ijo0MDB9/2.png?token-hash=RhmLOSIz7DbfDv71zRubS9FV2uAZ6FvkRvfScdOjHxc%3D",
+        "requires_shipping": true
+      },
+      {
+        "id": "10135261",
+        "title": "Bonus Videos!",
+        "amount_cents": 700,
+        "amount_usd": 7,
+        "description": "Everything from the previous level plus:\nAccess to bonus videos\n\nAccess to deleted scenes\n\nAccess to director's commentaries\n\nComped membership at Substack, upon request, if signed up for a year",
+        "patron_count": null,
+        "image_url": "https://c10.patreonusercontent.com/4/patreon-media/p/reward/10135261/cbd70a270b864344906e891359066a24/eyJ3Ijo0MDB9/1.png?token-hash=5IvA4HhqPjzZdhP-iwpmSqJ0OROXDi9InpH65C0hhQ4%3D",
+        "requires_shipping": true
+      },
+      {
+        "id": "10135302",
+        "title": "Wall of Thanks",
+        "amount_cents": 1000,
+        "amount_usd": 10,
+        "description": "Everything from the previous levels plus:\nThe letters that comprise the label the world gave you, or that you gave yourself, listed on the Wall of Thanks (with your twitter account if you include it) on the CGP Grey website until the end of time or the end of your pledge in order of lifetime assistance. (Wall updated after each video upload)\n\nComped membership at Substack, upon request, if signed up for a year",
+        "patron_count": null,
+        "image_url": "https://c10.patreonusercontent.com/4/patreon-media/p/reward/10135302/5afceac0cfde46aaad1bf5a5fbff63d6/eyJ3Ijo0MDB9/1.png?token-hash=bOEc1jFP9y4H5wVzSTIYigllNXhjquzYgpatWFYomuk%3D",
+        "requires_shipping": true
+      },
+      {
+        "id": "7702168",
+        "title": "Live Chat in the Discord!",
+        "amount_cents": 1500,
+        "amount_usd": 15,
+        "description": "Everything from the previous levels plus:\nAccess to live channel in Discord where you can ask Grey questions during the live director's commentaries and comment in the chat\n\nComped membership at Substack, upon request, if signed up for a year",
+        "patron_count": null,
+        "image_url": "https://c10.patreonusercontent.com/4/patreon-media/p/reward/7702168/7c34a2d76abd452d9c065b58253c0991/eyJ3Ijo0MDB9/2.png?token-hash=Yn_lG4H1GTvjhuRevxcitORHOOt9vrOl6_r35X-SS7w%3D",
+        "requires_shipping": true
+      },
+      {
+        "id": "9970122",
+        "title": "Top Chicken!!",
+        "amount_cents": 10000,
+        "amount_usd": 100,
+        "description": "As thanks for substantially contributing to the production of the videos, at this level you receive everything from the previous levels plus:\n\nYour name and a social link of your choice listed in lifetime contribution order in the YouTube description and on the website as a \"Top Chicken\" for the videos you have helped to make possible. (Please send a direct message if you want a link next to your name -- we reserve the right to reject any link for any reason and obviously, everything must be school friendly)\n\nGolden name in Discord chat\n\nComped membership at Substack, upon request, if signed up for a year",
+        "patron_count": null,
+        "image_url": "https://c10.patreonusercontent.com/4/patreon-media/p/reward/9970122/d79df4c08fbe4fcc8be9253644af8d57/eyJ3Ijo0MDB9/1.png?token-hash=RnFYiojLeSH3CkHxZHNrEpVkKBX0iqJSzNpGr_Bu6QE%3D",
+        "requires_shipping": true
+      }
+    ],
+    "min_tier_cents": 300,
+    "max_tier_cents": 10000,
+    "est_monthly_cents": null,
+    "creation_count": 257,
+    "created_at": "2014-07-12T16:58:21.000+00:00",
+    "published_at": "2014-07-12T16:58:21.000+00:00",
+    "is_monthly": true,
+    "is_nsfw": false,
+    "currency": "USD",
+    "avatar_url": "https://c10.patreonusercontent.com/4/patreon-media/p/campaign/102208/0f769f15299f468aa4277c9c956a6720/eyJ3Ijo2MjB9/1.jpg?token-hash=rzlbRg5VkUEY6bq-qeCixjPJoLQNVjYelYyWRZXs7Q0%3D",
+    "cover_url": "https://c10.patreonusercontent.com/4/patreon-media/p/campaign/102208/7c2647622c054b3292b20ccefe624a57/eyJ3IjoxOTIwLCJ3ZSI6MX0%3D/3.jpg?token-hash=GTO-5nvI8y9c0OttvvcqXO_3SNu1EGML4Pz8ZrqrHSA%3D&token-time=1783123200",
+    "pledge_url": "https://www.patreon.com/checkout/cgpgrey",
+    "social_links": null,
+    "post_id": null,
+    "title": null,
+    "post_type": null,
+    "published_at_post": null,
+    "edited_at": null,
+    "is_public": null,
+    "is_paid": null,
+    "teaser_text": null,
+    "content_text": null,
+    "like_count": null,
+    "comment_count": null,
+    "post_url": null,
+    "media": null,
+    "parse_confidence": 0.95,
+    "warnings": [
+      "patron_count_private"
+    ],
+    "data_source": "json_api",
+    "scraped_at": "2026-06-05T03:16:24.860561+00:00"
+  }
+]
